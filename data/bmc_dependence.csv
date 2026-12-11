@@ -1,0 +1,7 @@
+a,b,rho,n
+smoking,obesity,0.2637,158
+smoking,diabetes,0.2728,158
+hiv,smoking,-0.3641,125
+hiv,diabetes,-0.2156,142
+obesity,diabetes,0.5712,179
+obesity,inactivity,0.5405,178

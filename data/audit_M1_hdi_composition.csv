@@ -1,0 +1,4 @@
+subset,n,low_n,medium_n,high_n,very_high_n,hdi_median,hdi_q1,hdi_q3
+SEV_full_177,177,33,37,42,62,0.735,0.5914999999999999,0.8485
+Comtrade_72,72,5,7,26,34,0.7885,0.72525,0.87825
+intersection,72,5,7,26,34,0.7885,0.72525,0.87825

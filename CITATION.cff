@@ -1,0 +1,65 @@
+{
+  "cff-version": "1.2.0",
+  "message": "If you use this software or dataset, please cite it as below.",
+  "title": "Exposure-metric choice and development-stage stratification change ecological conclusions: a prespecified audit of GLOBOCAN 2024 and official data",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Luo",
+      "given-names": "Hao",
+      "affiliation": "The ChenJiaqiao Hospital of ShaPingba District of Chongqing (The Affiliated Hospital of Chongqing Medical and Pharmaceutical College), Chongqing, China"
+    },
+    {
+      "family-names": "Jiang",
+      "given-names": "Guangde",
+      "affiliation": "The ChenJiaqiao Hospital of ShaPingba District of Chongqing (The Affiliated Hospital of Chongqing Medical and Pharmaceutical College), Chongqing, China"
+    },
+    {
+      "family-names": "He",
+      "given-names": "Wen",
+      "affiliation": "The ChenJiaqiao Hospital of ShaPingba District of Chongqing (The Affiliated Hospital of Chongqing Medical and Pharmaceutical College), Chongqing, China"
+    },
+    {
+      "family-names": "Lian",
+      "given-names": "Xinyan",
+      "affiliation": "The ChenJiaqiao Hospital of ShaPingba District of Chongqing (The Affiliated Hospital of Chongqing Medical and Pharmaceutical College), Chongqing, China"
+    },
+    {
+      "family-names": "He",
+      "given-names": "Juan",
+      "affiliation": "The ChenJiaqiao Hospital of ShaPingba District of Chongqing (The Affiliated Hospital of Chongqing Medical and Pharmaceutical College), Chongqing, China"
+    },
+    {
+      "family-names": "Kuang",
+      "given-names": "Junyi",
+      "affiliation": "The ChenJiaqiao Hospital of ShaPingba District of Chongqing (The Affiliated Hospital of Chongqing Medical and Pharmaceutical College), Chongqing, China"
+    },
+    {
+      "family-names": "Wang",
+      "given-names": "Yun",
+      "affiliation": "The ChenJiaqiao Hospital of ShaPingba District of Chongqing (The Affiliated Hospital of Chongqing Medical and Pharmaceutical College), Chongqing, China"
+    },
+    {
+      "family-names": "Wang",
+      "given-names": "Jie",
+      "affiliation": "The ChenJiaqiao Hospital of ShaPingba District of Chongqing (The Affiliated Hospital of Chongqing Medical and Pharmaceutical College), Chongqing, China"
+    },
+    {
+      "family-names": "Shu",
+      "given-names": "Ranxi",
+      "affiliation": "Shapingba Hospital affiliated to Chongqing University (Shapingba District People's Hospital of Chongqing), Chongqing, China"
+    }
+  ],
+  "version": "1.0.0",
+  "date-released": "2026-12-08",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "GLOBOCAN 2024",
+    "ecological study",
+    "methodological audit",
+    "specification curve",
+    "FDR sensitivity",
+    "human development index"
+  ],
+  "abstract": "Official country-level data and analysis code supporting a prespecified methodological audit of exposure-metric choice and HDI stratification in rare-cancer ecological associations."
+}

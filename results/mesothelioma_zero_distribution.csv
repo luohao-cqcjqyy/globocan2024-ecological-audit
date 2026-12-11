@@ -1,0 +1,5 @@
+﻿hdi_group,n,n_zero,zero_frac,kendall_tau_b,kendall_p
+low,33,15,45.5,-0.039,0.7685
+medium,37,19,51.4,0.063,0.6114
+high,42,8,19.0,0.119,0.2763
+very_high,62,4,6.5,0.733,0.0

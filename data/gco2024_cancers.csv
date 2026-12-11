@@ -1,0 +1,42 @@
+﻿id,label,ICD
+1,"Lip, oral cavity",C00-06
+2,Salivary glands,C07-08
+3,Oropharynx,C09-10
+4,Nasopharynx,C11
+5,Hypopharynx,C12-13
+6,Oesophagus,C15
+7,Stomach,C16
+8,Colon,C18
+9,Rectum,C19-20
+10,Anus,C21
+11,Liver and intrahepatic bile ducts,C22
+12,Gallbladder,C23
+13,Pancreas,C25
+14,Larynx,C32
+15,"Trachea, bronchus and lung",C33-34
+16,Melanoma of skin,C43
+17,Non-melanoma skin cancer,C44
+18,Mesothelioma,C45
+19,Kaposi sarcoma,C46
+20,Breast,C50
+21,Vulva,C51
+22,Vagina,C52
+23,Cervix uteri,C53
+24,Corpus uteri,C54
+25,Ovary,C56
+26,Penis,C60
+27,Prostate,C61
+28,Testis,C62
+29,Kidney,C64
+30,Bladder,C67
+31,"Brain, central nervous system",C70-72
+32,Thyroid,C73
+33,Hodgkin lymphoma,C81
+34,Non-Hodgkin lymphoma,C82-86+C88
+35,Multiple myeloma,C90
+36,Leukaemia,C91-95
+37,Other specified cancers,OTH
+38,Unspecified sites,C76-80+C96-97
+39,All cancers,C00-97
+40,All cancers excl. non-melanoma skin cancer,C00-97/C44
+41,Colorectum,C18-C21

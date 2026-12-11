@@ -1,0 +1,239 @@
+﻿country,label,short_label,country_iso3,continent_code,area_label,hdi_value,hdi_group,hdi_label,income_group,income_label,method_incidence,method_mortality,who_region
+4,Afghanistan,Afghanistan,AFG,4,South Central Asia,0.462,1,Low HDI,4,Low income,5,3c,EMRO
+8,Albania,Albania,ALB,5,Southern Europe,0.789,3,High HDI,2,Upper middle income,2a,3b,EURO
+12,Algeria,Algeria,DZA,1,Northern Africa,0.745,3,High HDI,3,Lower middle income,2b,3c,AFRO
+24,Angola,Angola,AGO,1,Middle Africa,0.591,2,Medium HDI,3,Lower middle income,2b,3c,AFRO
+31,Azerbaijan,Azerbaijan,AZE,4,Western Asia,0.76,3,High HDI,2,Upper middle income,3c,2a,EURO
+32,Argentina,Argentina,ARG,2,South America,0.849,4,Very High HDI,2,Upper middle income,3a,1,PAHO
+36,Australia,Australia,AUS,6,Australia/New Zealand,0.946,4,Very High HDI,1,High income,1,1,WPRO
+40,Austria,Austria,AUT,5,Western Europe,0.926,4,Very High HDI,1,High income,1,1,EURO
+44,Bahamas,Bahamas,BHS,2,Caribbean,0.82,4,Very High HDI,1,High income,3c,1,PAHO
+48,Bahrain,Bahrain,BHR,4,Western Asia,0.888,4,Very High HDI,1,High income,1,3c,EMRO
+50,Bangladesh,Bangladesh,BGD,4,South Central Asia,0.67,2,Medium HDI,3,Lower middle income,5,3c,SEARO
+51,Armenia,Armenia,ARM,4,Western Asia,0.786,3,High HDI,2,Upper middle income,3c,1,EURO
+52,Barbados,Barbados,BRB,2,Caribbean,0.809,4,Very High HDI,1,High income,2a,1,PAHO
+56,Belgium,Belgium,BEL,5,Western Europe,0.942,4,Very High HDI,1,High income,1,1,EURO
+64,Bhutan,Bhutan,BTN,4,South Central Asia,0.681,2,Medium HDI,3,Lower middle income,2a,3c,SEARO
+68,Bolivia (Plurinational State of),Bolivia,BOL,2,South America,0.698,2,Medium HDI,3,Lower middle income,3c,4,PAHO
+70,Bosnia Herzegovina,Bosnia Herzegovina,BIH,5,Southern Europe,0.779,3,High HDI,2,Upper middle income,3a,1,EURO
+72,Botswana,Botswana,BWA,1,Southern Africa,0.708,3,High HDI,2,Upper middle income,4,3c,AFRO
+76,Brazil,Brazil,BRA,2,South America,0.76,3,High HDI,2,Upper middle income,3a,1,PAHO
+84,Belize,Belize,BLZ,2,Central America,0.7,3,High HDI,3,Lower middle income,3c,1,PAHO
+90,Solomon Islands,Solomon Islands,SLB,6,Melanesia,0.562,2,Medium HDI,3,Lower middle income,5,3c,WPRO
+96,Brunei Darussalam,Brunei Darussalam,BRN,4,South-Eastern Asia,0.823,4,Very High HDI,1,High income,1,3c,WPRO
+100,Bulgaria,Bulgaria,BGR,5,Eastern Europe,0.799,3,High HDI,2,Upper middle income,1,1,EURO
+104,Myanmar,Myanmar,MMR,4,South-Eastern Asia,0.608,2,Medium HDI,3,Lower middle income,2b,3c,SEARO
+108,Burundi,Burundi,BDI,1,Eastern Africa,0.42,1,Low HDI,4,Low income,5,3c,AFRO
+112,Belarus,Belarus,BLR,5,Eastern Europe,0.801,4,Very High HDI,2,Upper middle income,1,2a,EURO
+116,Cambodia,Cambodia,KHM,4,South-Eastern Asia,0.6,2,Medium HDI,3,Lower middle income,5,3c,WPRO
+120,Cameroon,Cameroon,CMR,1,Middle Africa,0.587,2,Medium HDI,3,Lower middle income,4,3c,AFRO
+124,Canada,Canada,CAN,3,Northern America,0.935,4,Very High HDI,1,High income,1,1,PAHO
+132,Cape Verde,Cape Verde,CPV,1,Western Africa,0.661,2,Medium HDI,3,Lower middle income,2a,3c,AFRO
+140,Central African Republic,Central African Rep.,CAF,1,Middle Africa,0.387,1,Low HDI,4,Low income,5,3c,AFRO
+144,Sri Lanka,Sri Lanka,LKA,4,South Central Asia,0.78,3,High HDI,3,Lower middle income,2b,3c,SEARO
+148,Chad,Chad,TCD,1,Middle Africa,0.394,1,Low HDI,4,Low income,2b,3c,AFRO
+152,Chile,Chile,CHL,2,South America,0.86,4,Very High HDI,1,High income,3c,1,PAHO
+156,China,China,CHN,4,Eastern Asia,0.788,3,High HDI,2,Upper middle income,2b,2b,WPRO
+170,Colombia,Colombia,COL,2,South America,0.758,3,High HDI,2,Upper middle income,2b,1,PAHO
+174,Comoros,Comoros,COM,1,Eastern Africa,0.586,2,Medium HDI,3,Lower middle income,5,3c,AFRO
+178,"Congo, Republic of",Congo,COG,1,Middle Africa,0.593,2,Medium HDI,3,Lower middle income,2b,3c,AFRO
+180,"Congo, Democratic Republic of","Congo, Dem. Rep. of",COD,1,Middle Africa,0.481,1,Low HDI,4,Low income,5,3c,AFRO
+188,Costa Rica,Costa Rica,CRI,2,Central America,0.806,4,Very High HDI,2,Upper middle income,1,1,PAHO
+191,Croatia,Croatia,HRV,5,Southern Europe,0.878,4,Very High HDI,1,High income,1,1,EURO
+192,Cuba,Cuba,CUB,2,Caribbean,0.764,3,High HDI,2,Upper middle income,3c,1,PAHO
+196,Cyprus,Cyprus,CYP,5,Southern Europe,0.907,4,Very High HDI,1,High income,1,1,EURO
+203,Czechia,Czechia,CZE,5,Eastern Europe,0.895,4,Very High HDI,1,High income,1,1,EURO
+204,Benin,Benin,BEN,1,Western Africa,0.504,1,Low HDI,3,Lower middle income,2b,3c,AFRO
+208,Denmark,Denmark,DNK,5,Northern Europe,0.952,4,Very High HDI,1,High income,1,1,EURO
+214,Dominican Republic,Dominican Rep.,DOM,2,Caribbean,0.766,3,High HDI,2,Upper middle income,3c,4,PAHO
+218,Ecuador,Ecuador,ECU,2,South America,0.765,3,High HDI,2,Upper middle income,3c,1,PAHO
+222,El Salvador,El Salvador,SLV,2,Central America,0.674,2,Medium HDI,3,Lower middle income,3c,1,PAHO
+226,Equatorial Guinea,Equatorial Guinea,GNQ,1,Middle Africa,0.65,2,Medium HDI,2,Upper middle income,5,3c,AFRO
+231,Ethiopia,Ethiopia,ETH,1,Eastern Africa,0.492,1,Low HDI,4,Low income,2b,3c,AFRO
+232,Eritrea,Eritrea,ERI,1,Eastern Africa,0.493,1,Low HDI,4,Low income,5,3c,AFRO
+233,Estonia,Estonia,EST,5,Northern Europe,0.899,4,Very High HDI,1,High income,1,1,EURO
+242,Fiji,Fiji,FJI,6,Melanesia,0.729,3,High HDI,2,Upper middle income,3b,1,WPRO
+246,Finland,Finland,FIN,5,Northern Europe,0.942,4,Very High HDI,1,High income,1,1,EURO
+250,France (metropolitan),France,FRA,5,Western Europe,0.91,4,Very High HDI,1,High income,3a,1,EURO
+254,French Guyana,Fr. Guyana,GUF,2,South America,,,,,,3c,1,PAHO
+258,French Polynesia,Fr. Polynesia,PYF,6,Polynesia,,,,1,High income,1,3b,WPRO
+262,Djibouti,Djibouti,DJI,1,Eastern Africa,0.515,1,Low HDI,3,Lower middle income,5,3c,EMRO
+266,Gabon,Gabon,GAB,1,Middle Africa,0.693,2,Medium HDI,2,Upper middle income,2b,3c,AFRO
+268,Georgia,Georgia,GEO,4,Western Asia,0.814,4,Very High HDI,2,Upper middle income,3c,1,EURO
+270,The Republic of the Gambia,The Gambia,GMB,1,Western Africa,0.495,1,Low HDI,4,Low income,4,3c,AFRO
+275,Gaza Strip and West Bank,State of Palestine,PSE,4,Western Asia,0.716,3,High HDI,3,Lower middle income,5,3c,EMRO
+276,Germany,Germany,DEU,5,Western Europe,0.95,4,Very High HDI,1,High income,1,1,EURO
+288,Ghana,Ghana,GHA,1,Western Africa,0.602,2,Medium HDI,3,Lower middle income,4,3c,AFRO
+300,Greece,Greece,GRC,5,Southern Europe,0.893,4,Very High HDI,1,High income,3b,1,EURO
+312,"France, Guadeloupe",Fr. Guadeloupe,GLP,2,Caribbean,,,,,,1,3c,PAHO
+316,Guam,Guam,GUM,6,Micronesia,,,,1,High income,5,3b,WPRO
+320,Guatemala,Guatemala,GTM,2,Central America,0.629,2,Medium HDI,2,Upper middle income,3c,1,PAHO
+324,Guinea,Guinea,GIN,1,Western Africa,0.471,1,Low HDI,4,Low income,2b,3c,AFRO
+328,Guyana,Guyana,GUY,2,South America,0.742,3,High HDI,2,Upper middle income,3c,1,PAHO
+332,Haiti,Haiti,HTI,2,Caribbean,0.552,2,Medium HDI,3,Lower middle income,3c,4,PAHO
+340,Honduras,Honduras,HND,2,Central America,0.624,2,Medium HDI,3,Lower middle income,2b,3c,PAHO
+348,Hungary,Hungary,HUN,5,Eastern Europe,0.851,4,Very High HDI,1,High income,3b,1,EURO
+352,Iceland,Iceland,ISL,5,Northern Europe,0.959,4,Very High HDI,1,High income,1,1,EURO
+356,India,India,IND,4,South Central Asia,0.644,2,Medium HDI,3,Lower middle income,2b,3a,SEARO
+360,Indonesia,Indonesia,IDN,4,South-Eastern Asia,0.713,3,High HDI,3,Lower middle income,4,3c,SEARO
+364,"Iran, Islamic Republic of",Iran,IRN,4,South Central Asia,0.78,3,High HDI,3,Lower middle income,2a,3c,EMRO
+368,Iraq,Iraq,IRQ,4,Western Asia,0.673,2,Medium HDI,2,Upper middle income,2a,3c,EMRO
+372,Ireland,Ireland,IRL,5,Northern Europe,0.95,4,Very High HDI,1,High income,1,1,EURO
+376,Israel,Israel,ISR,4,Western Asia,0.915,4,Very High HDI,1,High income,1,1,EURO
+380,Italy,Italy,ITA,5,Southern Europe,0.906,4,Very High HDI,1,High income,3a,1,EURO
+384,Côte d'Ivoire,Côte d'Ivoire,CIV,1,Western Africa,0.534,1,Low HDI,3,Lower middle income,4,3c,AFRO
+388,Jamaica,Jamaica,JAM,2,Caribbean,0.706,3,High HDI,2,Upper middle income,3c,1,PAHO
+392,Japan,Japan,JPN,4,Eastern Asia,0.92,4,Very High HDI,1,High income,1,1,WPRO
+398,Kazakhstan,Kazakhstan,KAZ,4,South Central Asia,0.802,4,Very High HDI,2,Upper middle income,3c,1,EURO
+400,Jordan,Jordan,JOR,4,Western Asia,0.736,3,High HDI,2,Upper middle income,3c,1,EMRO
+404,Kenya,Kenya,KEN,1,Eastern Africa,0.601,2,Medium HDI,3,Lower middle income,2b,3c,AFRO
+408,"Korea, Democratic People's Republic of","Korea, Dem. People. Rep. of",PRK,4,Eastern Asia,,,,4,Low income,5,3c,SEARO
+410,"Korea, Republic of","Korea, Rep.",KOR,4,Eastern Asia,0.929,4,Very High HDI,1,High income,1,1,WPRO
+414,Kuwait,Kuwait,KWT,4,Western Asia,0.847,4,Very High HDI,1,High income,2a,3c,EMRO
+417,Kyrgyzstan,Kyrgyzstan,KGZ,4,South Central Asia,0.701,3,High HDI,3,Lower middle income,3c,1,EURO
+418,Lao People's Democratic Republic,Lao People's Dem.,LAO,4,South-Eastern Asia,0.62,2,Medium HDI,3,Lower middle income,5,3c,WPRO
+422,Lebanon,Lebanon,LBN,4,Western Asia,0.723,3,High HDI,2,Upper middle income,2a,3c,EMRO
+426,Lesotho,Lesotho,LSO,1,Southern Africa,0.521,1,Low HDI,3,Lower middle income,5,3c,AFRO
+428,Latvia,Latvia,LVA,5,Northern Europe,0.879,4,Very High HDI,1,High income,1,1,EURO
+430,Liberia,Liberia,LBR,1,Western Africa,0.487,1,Low HDI,4,Low income,5,3c,AFRO
+434,Libya,Libya,LBY,1,Northern Africa,0.746,3,High HDI,2,Upper middle income,2b,3c,EMRO
+440,Lithuania,Lithuania,LTU,5,Northern Europe,0.879,4,Very High HDI,1,High income,1,1,EURO
+442,Luxembourg,Luxembourg,LUX,5,Western Europe,0.927,4,Very High HDI,1,High income,3b,1,EURO
+450,Madagascar,Madagascar,MDG,1,Eastern Africa,0.487,1,Low HDI,4,Low income,5,3c,AFRO
+454,Malawi,Malawi,MWI,1,Eastern Africa,0.508,1,Low HDI,4,Low income,2b,3c,AFRO
+458,Malaysia,Malaysia,MYS,4,South-Eastern Asia,0.807,4,Very High HDI,2,Upper middle income,2b,3c,WPRO
+462,Maldives,Maldives,MDV,4,South Central Asia,0.762,3,High HDI,2,Upper middle income,5,3c,SEARO
+466,Mali,Mali,MLI,1,Western Africa,0.41,1,Low HDI,4,Low income,2b,3c,AFRO
+470,Malta,Malta,MLT,5,Southern Europe,0.915,4,Very High HDI,1,High income,1,1,EURO
+474,"France, Martinique",Fr. Martinique,MTQ,2,Caribbean,,,,,,1,1,PAHO
+478,Mauritania,Mauritania,MRT,1,Western Africa,0.54,1,Low HDI,3,Lower middle income,5,3c,AFRO
+480,Mauritius,Mauritius,MUS,1,Eastern Africa,0.796,3,High HDI,2,Upper middle income,2a,1,AFRO
+484,Mexico,Mexico,MEX,2,Central America,0.781,3,High HDI,2,Upper middle income,3b,1,PAHO
+496,Mongolia,Mongolia,MNG,4,Eastern Asia,0.741,3,High HDI,3,Lower middle income,3c,1,WPRO
+498,Republic of Moldova,Moldova,MDA,5,Eastern Europe,0.763,3,High HDI,2,Upper middle income,3b,1,EURO
+499,Montenegro,Montenegro,MNE,5,Southern Europe,0.844,4,Very High HDI,2,Upper middle income,3b,2a,EURO
+504,Morocco,Morocco,MAR,1,Northern Africa,0.698,2,Medium HDI,3,Lower middle income,2b,3c,EMRO
+508,Mozambique,Mozambique,MOZ,1,Eastern Africa,0.461,1,Low HDI,4,Low income,2b,3c,AFRO
+512,Oman,Oman,OMN,4,Western Asia,0.819,4,Very High HDI,1,High income,2a,3c,EMRO
+516,Namibia,Namibia,NAM,1,Southern Africa,0.61,2,Medium HDI,2,Upper middle income,2a,3c,AFRO
+524,Nepal,Nepal,NPL,4,South Central Asia,0.601,2,Medium HDI,3,Lower middle income,5,3c,SEARO
+528,The Netherlands,The Netherlands,NLD,5,Western Europe,0.946,4,Very High HDI,1,High income,1,1,EURO
+531,Curaçao,Curaçao,CUW,2,Caribbean,,,,1,High income,2a,3c,
+540,New Caledonia,Fr. New Caledonia,NCL,6,Melanesia,,,,1,High income,1,3b,WPRO
+548,Vanuatu,Vanuatu,VUT,6,Melanesia,0.614,2,Medium HDI,3,Lower middle income,5,3b,WPRO
+554,New Zealand,New Zealand,NZL,6,Australia/New Zealand,0.939,4,Very High HDI,1,High income,1,1,WPRO
+558,Nicaragua,Nicaragua,NIC,2,Central America,0.669,2,Medium HDI,3,Lower middle income,3c,1,PAHO
+562,Niger,Niger,NER,1,Western Africa,0.394,1,Low HDI,4,Low income,4,3c,AFRO
+566,Nigeria,Nigeria,NGA,1,Western Africa,0.548,1,Low HDI,3,Lower middle income,4,3c,AFRO
+578,Norway,Norway,NOR,5,Northern Europe,0.966,4,Very High HDI,1,High income,1,1,EURO
+586,Pakistan,Pakistan,PAK,4,South Central Asia,0.54,1,Low HDI,3,Lower middle income,4,3c,EMRO
+591,Panama,Panama,PAN,2,Central America,0.82,4,Very High HDI,2,Upper middle income,3c,1,PAHO
+598,Papua New Guinea,Papua New Guinea,PNG,6,Melanesia,0.568,2,Medium HDI,3,Lower middle income,3c,4,WPRO
+600,Paraguay,Paraguay,PRY,2,South America,0.731,3,High HDI,2,Upper middle income,3c,1,PAHO
+604,Peru,Peru,PER,2,South America,0.762,3,High HDI,2,Upper middle income,3a,1,PAHO
+608,Philippines,Philippines,PHL,4,South-Eastern Asia,0.71,3,High HDI,3,Lower middle income,2b,1,WPRO
+616,Poland,Poland,POL,5,Eastern Europe,0.881,4,Very High HDI,1,High income,1,1,EURO
+620,Portugal,Portugal,PRT,5,Southern Europe,0.874,4,Very High HDI,1,High income,3a,1,EURO
+624,Guinea-Bissau,Guinea-Bissau,GNB,1,Western Africa,0.483,1,Low HDI,4,Low income,5,3c,AFRO
+626,Timor-Leste,Timor-Leste,TLS,4,South-Eastern Asia,0.566,2,Medium HDI,3,Lower middle income,5,3c,SEARO
+630,Puerto Rico,Puerto Rico,PRI,2,Caribbean,,,,1,High income,1,3c,PAHO
+634,Qatar,Qatar,QAT,4,Western Asia,0.875,4,Very High HDI,1,High income,2a,3c,EMRO
+638,"France, La Réunion",Fr. La Réunion,REU,1,Eastern Africa,,,,,,2a,1,AFRO
+642,Romania,Romania,ROU,5,Eastern Europe,0.827,4,Very High HDI,2,Upper middle income,3b,1,EURO
+643,Russian Federation,Russia,RUS,5,Eastern Europe,0.821,4,Very High HDI,2,Upper middle income,2b,1,EURO
+646,Rwanda,Rwanda,RWA,1,Eastern Africa,0.548,1,Low HDI,4,Low income,2b,3c,AFRO
+662,Saint Lucia,Saint Lucia,LCA,2,Caribbean,0.725,3,High HDI,2,Upper middle income,3c,1,PAHO
+678,Sao Tome and Principe,Sao Tome and Principe,STP,1,Western Africa,0.613,2,Medium HDI,3,Lower middle income,5,3c,AFRO
+682,Saudi Arabia,Saudi Arabia,SAU,4,Western Asia,0.875,4,Very High HDI,1,High income,2a,3c,EMRO
+686,Senegal,Senegal,SEN,1,Western Africa,0.517,1,Low HDI,3,Lower middle income,5,3c,AFRO
+688,Serbia,Serbia,SRB,5,Southern Europe,0.805,4,Very High HDI,2,Upper middle income,3b,1,EURO
+694,Sierra Leone,Sierra Leone,SLE,1,Western Africa,0.458,1,Low HDI,4,Low income,5,3c,AFRO
+702,Singapore,Singapore,SGP,4,South-Eastern Asia,0.949,4,Very High HDI,1,High income,3a,1,WPRO
+703,Slovakia,Slovakia,SVK,5,Eastern Europe,0.855,4,Very High HDI,1,High income,3a,1,EURO
+704,Viet Nam,Viet Nam,VNM,4,South-Eastern Asia,0.726,3,High HDI,3,Lower middle income,2b,3c,WPRO
+705,Slovenia,Slovenia,SVN,5,Southern Europe,0.926,4,Very High HDI,1,High income,1,1,EURO
+706,Somalia,Somalia,SOM,1,Eastern Africa,0.38,1,Low HDI,4,Low income,5,3c,EMRO
+710,South Africa,South Africa,ZAF,1,Southern Africa,0.717,3,High HDI,2,Upper middle income,4,1,AFRO
+716,Zimbabwe,Zimbabwe,ZWE,1,Eastern Africa,0.55,2,Medium HDI,3,Lower middle income,2b,3c,AFRO
+724,Spain,Spain,ESP,5,Southern Europe,0.911,4,Very High HDI,1,High income,3a,1,EURO
+728,South Sudan,South Sudan,SSD,1,Eastern Africa,0.381,1,Low HDI,4,Low income,5,3c,AFRO
+729,Sudan,Sudan,SDN,1,Northern Africa,0.516,1,Low HDI,4,Low income,4,3c,EMRO
+740,Suriname,Suriname,SUR,2,South America,0.69,2,Medium HDI,2,Upper middle income,3c,1,PAHO
+748,Eswatini,Eswatini,SWZ,1,Southern Africa,0.61,2,Medium HDI,3,Lower middle income,2a,3c,AFRO
+752,Sweden,Sweden,SWE,5,Northern Europe,0.952,4,Very High HDI,1,High income,1,1,EURO
+756,Switzerland,Switzerland,CHE,5,Western Europe,0.967,4,Very High HDI,1,High income,3a,1,EURO
+760,Syrian Arab Republic,Syria,SYR,4,Western Asia,0.557,2,Medium HDI,4,Low income,5,3c,EMRO
+762,Tajikistan,Tajikistan,TJK,4,South Central Asia,0.679,2,Medium HDI,3,Lower middle income,3c,2a,EURO
+764,Thailand,Thailand,THA,4,South-Eastern Asia,0.803,4,Very High HDI,2,Upper middle income,2b,3c,SEARO
+768,Togo,Togo,TGO,1,Western Africa,0.547,1,Low HDI,4,Low income,5,3c,AFRO
+780,Trinidad and Tobago,Trinidad and Tobago,TTO,2,Caribbean,0.814,4,Very High HDI,1,High income,2a,1,PAHO
+784,United Arab Emirates,U.A.E.,ARE,4,Western Asia,0.937,4,Very High HDI,1,High income,2a,3c,EMRO
+788,Tunisia,Tunisia,TUN,1,Northern Africa,0.732,3,High HDI,3,Lower middle income,2b,3c,EMRO
+792,Türkiye,Türkiye,TUR,4,Western Asia,0.855,4,Very High HDI,2,Upper middle income,2b,3a,EURO
+795,Turkmenistan,Turkmenistan,TKM,4,South Central Asia,0.744,3,High HDI,2,Upper middle income,3c,1,EURO
+800,Uganda,Uganda,UGA,1,Eastern Africa,0.55,2,Medium HDI,4,Low income,2b,3c,AFRO
+804,Ukraine,Ukraine,UKR,5,Eastern Europe,0.734,3,High HDI,3,Lower middle income,1,1,EURO
+807,North Macedonia,Macedonia,MKD,5,Southern Europe,0.765,3,High HDI,2,Upper middle income,3b,1,EURO
+818,Egypt,Egypt,EGY,1,Northern Africa,0.728,3,High HDI,3,Lower middle income,2b,3c,EMRO
+826,United Kingdom,UK,GBR,5,Northern Europe,0.94,4,Very High HDI,1,High income,1,1,EURO
+834,"Tanzania, United Republic of",Tanzania,TZA,1,Eastern Africa,0.532,1,Low HDI,3,Lower middle income,2b,3c,AFRO
+840,United States of America,USA,USA,3,Northern America,0.927,4,Very High HDI,1,High income,1,1,PAHO
+854,Burkina Faso,Burkina Faso,BFA,1,Western Africa,0.438,1,Low HDI,4,Low income,4,3c,AFRO
+858,Uruguay,Uruguay,URY,2,South America,0.83,4,Very High HDI,1,High income,1,1,PAHO
+860,Uzbekistan,Uzbekistan,UZB,4,South Central Asia,0.727,3,High HDI,3,Lower middle income,3c,1,EURO
+862,Venezuela,Venezuela,VEN,2,South America,0.699,2,Medium HDI,,,3b,1,PAHO
+882,Samoa,Samoa,WSM,6,Polynesia,0.702,3,High HDI,3,Lower middle income,5,3b,WPRO
+887,Yemen,Yemen,YEM,4,Western Asia,0.424,1,Low HDI,4,Low income,5,3c,EMRO
+894,Zambia,Zambia,ZMB,1,Eastern Africa,0.569,2,Medium HDI,3,Lower middle income,2b,3c,AFRO
+900,World,World,,0,World,,,,,,,,
+903,Africa,Africa,,1,,,,,,,,,
+904,Latin America and the Caribbean,LAC,,2,,,,,,,,,
+905,Northern America,N. America,,3,Northern America,,,,,,,,
+906,Eastern Asia,E. Asia,,4,Eastern Asia,,,,,,,,
+908,Europe,Europe,,5,,,,,,,,,
+909,Oceania,Oceania,,6,,,,,,,,,
+910,Eastern Africa,E. Africa,,1,Eastern Africa,,,,,,,,
+911,Middle Africa,M. Africa,,1,Middle Africa,,,,,,,,
+912,Northern Africa,N. Africa,,1,Northern Africa,,,,,,,,
+913,Southern Africa,S. Africa,,1,Southern Africa,,,,,,,,
+914,Western Africa,W. Africa,,1,Western Africa,,,,,,,,
+915,Caribbean,Caribbean,,2,Caribbean,,,,,,,,
+916,Central America,C. America,,2,Central America,,,,,,,,
+920,South-Eastern Asia,South-E. Asia,,4,South-Eastern Asia,,,,,,,,
+921,South Central Asia,South C. Asia,,4,South Central Asia,,,,,,,,
+922,Western Asia,W. Asia,,4,Western Asia,,,,,,,,
+923,Eastern Europe,Central-E. Europe,,5,Eastern Europe,,,,,,,,
+924,Northern Europe,N. Europe,,5,Northern Europe,,,,,,,,
+925,Southern Europe,S. Europe,,5,Southern Europe,,,,,,,,
+926,Western Europe,W. Europe,,5,Western Europe,,,,,,,,
+927,Australia-New Zealand,Australia/N. Zealand,,6,Australia/New Zealand,,,,,,,,
+928,Melanesia,Melanesia,,6,Melanesia,,,,,,,,
+931,South America,S. America,,2,South America,,,,,,,,
+935,Asia,Asia,,4,,,,,,,,,
+940,European Union (27),E.U. (27),,,,,,,,,,,
+954,Micronesia,Micronesia,,6,Micronesia,,,,,,,,
+957,Polynesia,Polynesia,,6,Polynesia,,,,,,,,
+963,Sub-Saharan Africa,S.S.Africa,,,,,,,,,,,
+964,Micronesia/Polynesia,Micronesia/Polynesia,,,,,,,,,,,
+971,Sub-Saharan Africa Hub,S.S.Africa Hub,,,,,,,,,,,
+972,Caribbean hub,Caribbean Hub,,,,,,,,,,,
+973,Latin America Hub,L. America Hub,,,,,,,,,,,
+974,"South, East and South-Eastern Asia Hub","S., E. and South-E. Asia Hub",,,,,,,,,,,
+975,"Northern Africa, Central and Western Asia Hub","N. Africa, C. and W. Asia Hub",,,,,,,,,,,
+976,Pacific Islands Hub,P. Islands Hub,,,,,,,,,,,
+981,Very HDI country,Very high HDI,,,,,,,,,,,
+982,High HDI country,High HDI,,,,,,,,,,,
+983,Medium HDI country,Medium HDI,,,,,,,,,,,
+984,Low HDI country,Low HDI,,,,,,,,,,,
+985,High HDI country (but China),High HDI / China),,,,,,,,,,,
+986,Medium HDI country (but India),Medium HDI / India,,,,,,,,,,,
+987,High income,High income,,,,,,,,,,,
+988,Upper middle income,Upper middle income,,,,,,,,,,,
+989,Lower middle income,Low middle income,,,,,,,,,,,
+990,Low income,Low income,,,,,,,,,,,
+991,WHO Africa region (AFRO),AFRO,,,,,,,,,,,
+992,WHO Americas region (PAHO),PAHO,,,,,,,,,,,
+993,WHO East Mediterranean region (EMRO),EMRO,,,,,,,,,,,
+994,WHO Europe region (EURO),EURO,,,,,,,,,,,
+995,WHO South-East Asia region (SEARO),SEARO,,,,,,,,,,,
+996,WHO Western Pacific region (WPRO),WPRO,,,,,,,,,,,
